@@ -320,6 +320,7 @@ yDiv Doctoral Programme studentship, German Centre for Integrative Biodiversity 
 
 ## Societies
 
+- American Society for Microbiology (ASM), member
 - International Society for Microbial Ecology (ISME), member
 - Royal Society of Biology (RSB), member (MRSB)
 - British Ecological Society (BES), member
