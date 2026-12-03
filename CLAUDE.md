@@ -128,6 +128,6 @@ there with the repo's `topic: description` message style (`personal-webpage: …
   Don't add an award year.
 - Prose style: no em dashes anywhere in site text (use commas, colons or a new sentence).
 - Open items: footer accessibility statement, custom domain (undecided — no `CNAME`).
-  `FriendChip` and `plate-functions` are private repos; their cards are marked private and
-  unlinked until they are made public (add `path:`, drop `subtitle:`). The homepage `Recent`
-  list is hand-maintained: keep it to the three or four newest items.
+  `plate-functions` is a private repo; its card is marked private and unlinked until it is
+  made public (add `path:`, drop `subtitle:`). FriendChip went public on 2026-12-03 and
+  its card now links to the repo. The homepage `Recent` list is hand-maintained: keep it to the three or four newest items.

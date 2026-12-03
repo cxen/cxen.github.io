@@ -1,12 +1,10 @@
 - title: FriendChip
-  subtitle: Private repository
+  path: https://github.com/cxen/FriendChip
   description: >-
     From a raw .lif/.nd2 microfluidics timelapse to single-cell growth rates,
     dose–response fits and cross-feeding maps. One config per experiment, one CLI,
     GPU segmentation and tracking.
   categories: [Python, image analysis, microfluidics, author]
-  # TODO: add `path: https://github.com/cxen/FriendChip` and drop `subtitle:` once
-  # the repository is public.
 
 - title: plate-functions
   subtitle: Private repository
