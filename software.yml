@@ -1,9 +1,11 @@
 - title: FriendChip
   path: https://github.com/cxen/FriendChip
+  # Overridden on page load by the live GitHub description (assets/github-descriptions.html);
+  # this text is the fallback, so keep it in sync with the repo description.
   description: >-
-    From a raw .lif/.nd2 microfluidics timelapse to single-cell growth rates,
-    dose–response fits and cross-feeding maps. One config per experiment, one CLI,
-    GPU segmentation and tracking.
+    Microfluidics timelapse to single-cell growth rates: one config per experiment,
+    from raw .lif/.nd2 through GPU segmentation and tracking to cross-feeding and
+    dose-response analyses.
   categories: [Python, image analysis, microfluidics, author]
 
 - title: plate-functions

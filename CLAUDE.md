@@ -80,6 +80,11 @@ Flat Quarto website project, no computations (no `_freeze`).
   adding an item to `software.yml`. Private repos get `subtitle: Private repository` and no
   `path:`; Quarto still wraps such cards in an empty `<a>`, so `assets/unlink-cards.html`
   (included after the body) unwraps them and adds `.card-unlinked` for the dashed border.
+  `assets/github-descriptions.html` (site-wide include) replaces the description of each
+  repo in its `LIVE_REPOS` list (currently FriendChip) with the live GitHub repo
+  description on page load, cached per browser session. The `software.yml` text stays as
+  the no-JS/API-failure fallback, so keep it in sync. Forks (ChiBio) stay off the list:
+  their GitHub description is upstream's. Live text bypasses the no-em-dash rule.
 - `designs.qmd` + `designs.yml` — "3D designs" page, the same grid `listing` pattern as
   software but with a thumbnail (`image` + `image-alt`, files in `images/designs/`). Items
   were taken from the user's Printables profile (`@Juvencus_113766`; its public GraphQL API at

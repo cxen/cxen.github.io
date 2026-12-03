@@ -55,4 +55,5 @@ format:
       - assets/email.html
       - assets/unlink-cards.html
       - assets/card-carousel.html
+      - assets/github-descriptions.html
     smooth-scroll: true
