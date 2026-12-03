@@ -1,6 +1,7 @@
 ---
 title: "Curriculum Vitae"
 description: "CV of Constantinos Xenophontos: employment, education, publications, talks, teaching, outreach and skills. Also available as a PDF."
+bibliography: references.bib
 nocite: '@*'
 filters:
   - assets/cv-typst.lua

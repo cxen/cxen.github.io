@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Personal academic website for Constantinos Xenophontos, built with **Quarto** (1.10.x at
+Personal academic website for Constantinos Xenophontos, built with **Quarto** (1.11.x at
 `/usr/local/bin/quarto`) and served by **GitHub Pages** as a user site. The repo name
 `cxen/cxen.github.io` is load-bearing — a GitHub user site must exactly match the account name,
 so don't rename it. History was deliberately wiped in Aug 2026 to restart from a clean Quarto
@@ -47,15 +47,18 @@ misbehaves.
 Flat Quarto website project, no computations (no `_freeze`).
 
 - `_quarto.yml` — site config. `project.render: ["*.qmd"]` is deliberate: it stops the
-  git-ignored `TODO.md`/`NOTES.md` from being rendered as pages. Site-wide `bibliography`
-  and `csl` live here so both `publications.qmd` and `cv.qmd` share them. Theme is
+  git-ignored `TODO.md`/`NOTES.md` from being rendered as pages. Site-wide `csl` lives
+  here. **Never add a site-wide `bibliography:`**: Quarto 1.11 merges it with
+  `publications.qmd`'s named map into a plain list, multibib then finds no keys and both
+  publication lists render empty (this happened silently from 2026-11-22 to 2026-12-03).
+  Each page declares its own. Theme is
   `flatly`/`darkly` with `custom.scss` layered on both.
 - `index.qmd` — homepage using Quarto's `about: template: trestles` (photo + links left,
   bio right). Contact links are in the `about.links` YAML, not the body.
 - `publications.qmd` — two lists via the `multibib` extension (`_extensions/pandoc-ext`,
   committed): `references.bib` → `#refs-articles`, `preprints.bib` → `#refs-preprints`, with
   `citeproc: false` and `validate-yaml: false` (the filter runs citeproc itself). `cv.qmd`
-  uses the site-wide `references.bib` alone with `nocite: '@*'` + `::: {#refs}`, so the PDF
+  declares `references.bib` alone with `nocite: '@*'` + `::: {#refs}`, so the PDF
   lists peer-reviewed articles only. **Add papers to the right `.bib`, never as hand-written
   HTML.** `assets/apa-cv.csl` (APA CV variant: no in-text keys, DOIs linked) does the
   formatting. Page-level `description:` is emitted as the `<meta>` description and hidden
