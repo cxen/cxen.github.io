@@ -432,7 +432,7 @@ FriendChip
 
 </div>
 <div class="card-text listing-description">
-<p>From a raw .lif/.nd2 microfluidics timelapse to single-cell growth rates, dose–response fits and cross-feeding maps. One config per experiment, one CLI, GPU segmentation and tracking.</p>
+<p>Microfluidics timelapse to single-cell growth rates: one config per experiment, from raw .lif/.nd2 through GPU segmentation and tracking to cross-feeding and dose-response analyses.</p>
 </div>
 </div>
 </div></a>
@@ -593,6 +593,40 @@ document.addEventListener("DOMContentLoaded", function () {
 
     holder.replaceWith(carousel);
     extra.remove();
+  });
+});
+</script>
+<!-- Live GitHub descriptions for software cards. For each repo in LIVE_REPOS, fetch
+     its description from the GitHub API and swap it into the card linking to that repo.
+     The description in software.yml stays as the fallback (no JS, crawlers, API errors or
+     the 60 requests/hour unauthenticated rate limit), so keep it roughly in sync.
+     Opt-in by name: forks such as ChiBio carry upstream's description on GitHub, so the
+     hand-written text there must not be replaced. -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var LIVE_REPOS = ["FriendChip"];
+  LIVE_REPOS.forEach(function (repo) {
+    var link = document.querySelector('a.quarto-grid-link[href="https://github.com/cxen/' + repo + '"]');
+    var target = link && link.querySelector(".listing-description p");
+    if (!target) return;
+    var key = "gh-desc:" + repo;
+    var apply = function (text) {
+      if (!text) return;
+      target.textContent = text;
+      target.setAttribute("data-gh-live", "");
+    };
+    var cached = null;
+    try { cached = sessionStorage.getItem(key); } catch (e) {}
+    if (cached !== null) { apply(cached); return; }
+    fetch("https://api.github.com/repos/cxen/" + repo, { headers: { Accept: "application/vnd.github+json" } })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        var text = data && data.description ? data.description.trim() : "";
+        if (!text) return;
+        try { sessionStorage.setItem(key, text); } catch (e) {}
+        apply(text);
+      })
+      .catch(function () {});
   });
 });
 </script>
