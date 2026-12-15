@@ -101,19 +101,6 @@ Since 2023
 The 2021 *FEMS Microbiology Ecology* article was selected as an
 [Editor's Choice](https://twitter.com/FEMSmicro/status/1397832504518795267).
 
-### Manuscript in preparation
-
-<!-- Title and author order from Literature-overview/manuscript/metabolomics-bef/metabolomics-bef.qmd
-     (7994df6, 2026-12-11). Update when the title changes or it is posted. -->
-Xenophontos, C., Taubert, M., Sanchez-Arcos, C., Pohnert, G., Harpole, W. S., & Küsel, K.
-Species richness increases how often synthetic bacterial communities gain and lose metabolic
-functions. *In preparation.*
-
-### Software
-
-Xenophontos, C. (2026). *FriendChip* [Computer program]. Zenodo.
-[https://doi.org/10.5281/zenodo.24727731](https://doi.org/10.5281/zenodo.24727731)
-
 ## Conference presentations
 
 ::::: {.columns .cv-entry}
@@ -305,7 +292,14 @@ EMBO Postdoctoral Fellowship, shortlisted and interviewed; not funded
 :::
 :::::
 
-<!-- HFSP Long-Term Fellowship (2023, not funded) removed 2026-12-15 at his request; still in the master CV. -->
+::::: {.columns .cv-entry}
+::: {.column .cv-when width="16%"}
+2023
+:::
+::: {.column width="84%"}
+HFSP Long-Term Fellowship, applied; not funded
+:::
+:::::
 
 ::::: {.columns .cv-entry}
 ::: {.column .cv-when width="16%"}
