@@ -103,8 +103,16 @@ The 2021 *FEMS Microbiology Ecology* article was selected as an
 
 ## Software
 
-Xenophontos, C. (2026). *FriendChip* [Computer program]. Zenodo.
-[https://doi.org/10.5281/zenodo.24727731](https://doi.org/10.5281/zenodo.24727731)
+::::: {.columns .cv-entry}
+::: {.column .cv-when width="16%"}
+2026
+:::
+::: {.column width="84%"}
+**FriendChip**, coculture microfluidics image analysis pipeline ([GitHub](https://github.com/cxen/FriendChip))
+
+[Xenophontos C. (2026). *FriendChip*. Zenodo. [doi:10.5281/zenodo.24727731](https://doi.org/10.5281/zenodo.24727731)]{.cv-detail}
+:::
+:::::
 
 ## Conference presentations
 
