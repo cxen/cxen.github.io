@@ -101,6 +101,11 @@ Since 2023
 The 2021 *FEMS Microbiology Ecology* article was selected as an
 [Editor's Choice](https://twitter.com/FEMSmicro/status/1397832504518795267).
 
+### Software
+
+Xenophontos, C. (2026). *FriendChip* [Computer program]. Zenodo.
+[https://doi.org/10.5281/zenodo.24727731](https://doi.org/10.5281/zenodo.24727731)
+
 ## Conference presentations
 
 ::::: {.columns .cv-entry}
